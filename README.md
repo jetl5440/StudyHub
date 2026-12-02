@@ -4,11 +4,7 @@ StudyHub is an Android app that helps university students organize their courses
 
 **GitHub repository:** https://github.com/jetl5440/StudyHub
 
-## Team members (Group 122)
-
-| Name | Student number |
-|------|----------------|
-| Jet Lin | 300471562 |
+**Team:** Group 122, Jet Lin (300471562)
 
 ## Users
 
