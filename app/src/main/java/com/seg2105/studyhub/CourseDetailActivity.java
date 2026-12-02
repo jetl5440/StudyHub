@@ -103,6 +103,11 @@ public class CourseDetailActivity extends BackButtonActivity {
             message += "\n\nIts " + taskCount + (taskCount == 1 ? " task" : " tasks")
                     + " will also be deleted.";
         }
+        int groupCount = db.countGroupsForCourse(courseId);
+        if (groupCount > 0) {
+            message += "\n\nIts " + groupCount + (groupCount == 1 ? " study group" : " study groups")
+                    + " will also be deleted.";
+        }
 
         new AlertDialog.Builder(this)
                 .setTitle("Delete course")

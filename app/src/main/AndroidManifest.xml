@@ -59,6 +59,34 @@
         <activity
             android:name=".TaskEditActivity"
             android:label="Task" />
+
+        <activity
+            android:name=".MyGroupsActivity"
+            android:label="My Study Groups" />
+
+        <activity
+            android:name=".GroupEditActivity"
+            android:label="Study Group" />
+
+        <activity
+            android:name=".GroupDetailActivity"
+            android:label="Study Group" />
+
+        <activity
+            android:name=".SearchGroupsActivity"
+            android:label="Find Study Groups" />
+
+        <activity
+            android:name=".MyRequestsActivity"
+            android:label="My Join Requests" />
+
+        <activity
+            android:name=".GroupRequestsActivity"
+            android:label="Requests" />
+
+        <activity
+            android:name=".MembersActivity"
+            android:label="Members" />
     </application>
 
 </manifest>

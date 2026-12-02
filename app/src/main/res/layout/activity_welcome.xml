@@ -30,6 +30,28 @@
             android:text="My Courses"
             android:visibility="gone" />
 
+        <Button
+            android:id="@+id/findGroupsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Find Study Groups"
+            android:visibility="gone" />
+
+        <Button
+            android:id="@+id/myRequestsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Join Requests"
+            android:visibility="gone" />
+
+        <!-- Only shown to study group leaders -->
+        <Button
+            android:id="@+id/myGroupsButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="My Study Groups"
+            android:visibility="gone" />
+
         <!-- Only shown to the admin -->
         <Button
             android:id="@+id/manageUsersButton"

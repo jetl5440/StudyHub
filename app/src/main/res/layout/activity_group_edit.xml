@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:fitsSystemWindows="true"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <EditText
+            android:id="@+id/groupNameInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Group name"
+            android:inputType="textCapWords" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingTop="8dp"
+            android:text="Course" />
+
+        <Spinner
+            android:id="@+id/courseSpinner"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:id="@+id/noCoursesText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="You have no courses yet. Add one in My Courses first."
+            android:visibility="gone" />
+
+        <EditText
+            android:id="@+id/groupDescriptionInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Description"
+            android:inputType="textMultiLine|textCapSentences" />
+
+        <EditText
+            android:id="@+id/meetingInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Meeting details (e.g. Tuesdays 6pm, Library 201)"
+            android:inputType="textCapSentences" />
+
+        <EditText
+            android:id="@+id/capacityInput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Capacity (maximum members)"
+            android:inputType="number"
+            android:maxLength="3" />
+
+        <CheckBox
+            android:id="@+id/activeCheckBox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Active (students can find and join it)" />
+
+        <Button
+            android:id="@+id/saveGroupButton"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save" />
+
+    </LinearLayout>
+</ScrollView>

@@ -72,7 +72,44 @@ public class WelcomeActivity extends Activity {
                     startActivity(intent);
                 }
             });
+
+            // Every student (including leaders) can find groups and see their join requests
+            Button findGroupsButton = findViewById(R.id.findGroupsButton);
+            findGroupsButton.setVisibility(View.VISIBLE);
+            findGroupsButton.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    openScreen(SearchGroupsActivity.class, signedInUsername);
+                }
+            });
+
+            Button myRequestsButton = findViewById(R.id.myRequestsButton);
+            myRequestsButton.setVisibility(View.VISIBLE);
+            myRequestsButton.setOnClickListener(new View.OnClickListener() {
+                @Override
+                public void onClick(View v) {
+                    openScreen(MyRequestsActivity.class, signedInUsername);
+                }
+            });
+
+            // Only study group leaders create and manage study groups
+            if (user instanceof StudyGroupLeader) {
+                Button myGroupsButton = findViewById(R.id.myGroupsButton);
+                myGroupsButton.setVisibility(View.VISIBLE);
+                myGroupsButton.setOnClickListener(new View.OnClickListener() {
+                    @Override
+                    public void onClick(View v) {
+                        openScreen(MyGroupsActivity.class, signedInUsername);
+                    }
+                });
+            }
         }
+    }
+
+    private void openScreen(Class<?> screen, String username) {
+        Intent intent = new Intent(this, screen);
+        intent.putExtra("username", username);
+        startActivity(intent);
     }
 
     private void logout() {

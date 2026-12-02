@@ -1,6 +1,6 @@
 package com.seg2105.studyhub;
 
-// A study group leader is a student who can also create study groups (later deliverables)
+// A study group leader is a student who can also create and manage study groups
 public class StudyGroupLeader extends Student {
 
     public StudyGroupLeader(String firstName, String lastName, String email, String username,

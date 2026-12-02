@@ -51,7 +51,22 @@ Log in as a **Student** or **Study Group Leader** and tap **My Courses** on the 
   - Task title (max 60), description (max 300) and due date are required.
 - When the admin deletes a student account, that student's courses and tasks are deleted too.
 
-The updated domain model is in `UML_Class_Diagram.pdf`.
+
+## Deliverable 4 – Study groups
+
+Test accounts are not built in: register a **Study Group Leader** and one or more **Students** with **Create Account**.
+
+- **Create study group** (Study Group Leader → **My Study Groups** → **Create Study Group**) – a group is linked to one of the leader's own courses and has a name, description, meeting details, capacity (2–100) and an Active checkbox.
+- **Manage study groups** – tap a group in **My Study Groups** to see it, **Edit Group**, **Deactivate/Activate Group** or **Delete Group**. Rule: deleting a group also removes its members and pending requests. Deleting a course also deletes its study groups.
+- **Search and filter** (any student → **Find Study Groups**) – search by course code, course title or category. Only **active** groups are shown; an empty search shows all of them.
+- **Request membership** – open a group and tap **Request to Join**. A student can send only one request per group (and a leader can't join their own group). **My Join Requests** shows each request as Pending, Accepted or Rejected.
+- **Manage requests** (leader → group → **Manage Requests**) – lists pending requests; tap one to **Accept** or **Reject** it.
+- **Member list** – **View Members** shows the accepted members. Only the group's leader and its members can see it.
+- **Capacity** – a request can't be accepted once the group has as many members as its capacity ("The group is full").
+- **Authorization** – only study group leaders see the group management screens, and the database only lets the leader who owns a group edit, deactivate, delete it or answer its requests.
+- **Validation** – group name (required, max 50, unique for the leader), course (required), description (required, max 300), meeting details (required, max 100), capacity (whole number 2–100, not below the current number of members), search text (max 50, letters/numbers/basic punctuation).
+
+The final UML class diagram is in `UML_Class_Diagram.pdf`, and the final report (with screenshots of every screen) is in `Final_Report.pdf`.
 
 ## Resources
 
